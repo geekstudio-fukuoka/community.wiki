@@ -11,6 +11,7 @@
 |#info_event|開催イベントの情報
 |#management_item|備品管理
 |#randam|雑談用
+|#rules|会員規約
 |#ほしいもの|GeekStudioにほしいもの
 |#自己紹介|自己紹介
 |#情報蒐集|情報収集用
