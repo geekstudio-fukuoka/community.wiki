@@ -28,7 +28,7 @@ GeekStudioコミュニティの公式Wikiです。
 
 - GeekStudioのSlackグループに入会必須。
 - GeekStdioの鍵が渡され、いつでも自由にGeekStudioを利用することが可能。
-- 月に100GeekStudioToken（以下、GST）を受け取ることが可能。
+- 月に100GSTを受け取ることが可能。
 
 ## 法人会員特典
 
