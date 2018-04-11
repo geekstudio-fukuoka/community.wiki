@@ -27,7 +27,7 @@ GeekStudioコミュニティの公式Wikiです。
 ## 個人会員特典
 
 - GeekStudioのSlackグループに入会必須。
-- GeekStdioの鍵が渡され、いつでも自由にGeekStudioを利用することが可能。
+- GeekStudioの鍵が渡され、いつでも自由にGeekStudioを利用することが可能。
 - 月に100GSTを受け取ることが可能。
 
 ## 法人会員特典
